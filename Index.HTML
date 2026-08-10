@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tanu ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; overflow:hidden;
+  display:flex; justify-content:center; align-items:center;
+  font-family:Georgia,serif; color:#54202d;
+  background:linear-gradient(135deg,#ffd6df,#f6a6b8,#ffe5eb);
+}
+.bg-heart{position:fixed;bottom:-50px;font-size:25px;opacity:.7;animation:rise 8s linear infinite}
+.h1{left:8%;animation-delay:0s}.h2{left:25%;animation-delay:2s}.h3{left:48%;animation-delay:4s}.h4{left:70%;animation-delay:1s}.h5{left:88%;animation-delay:3s}
+@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+.card{
+  width:min(92%,650px); max-height:92vh; overflow:auto;
+  padding:38px 30px; text-align:center;
+  background:rgba(255,255,255,.92); border-radius:30px;
+  box-shadow:0 25px 70px rgba(100,25,45,.25);
+  animation:show 1s ease; position:relative; z-index:2;
+}
+@keyframes show{from{opacity:0;transform:translateY(25px) scale(.96)}to{opacity:1;transform:none}}
+.heart{font-size:65px;animation:beat 1.15s infinite}
+@keyframes beat{50%{transform:scale(1.15)}}
+h1{margin:5px 0;color:#d92f5b;font-size:clamp(40px,9vw,65px)}
+h2{margin:0 0 22px;font-size:25px;font-weight:normal}
+p{font-size:18px;line-height:1.7;margin:15px auto;max-width:540px}
+.note{
+  background:#fff0f4;border-left:4px solid #d92f5b;
+  padding:20px;border-radius:15px;text-align:left;
+  font-style:italic;line-height:1.7
+}
+.promise{
+  margin-top:20px;padding:20px;border-radius:18px;
+  background:#ffe0e8;font-size:18px;line-height:1.7
+}
+button{
+  margin-top:25px;padding:15px 30px;border:0;border-radius:50px;
+  background:#d92f5b;color:white;font-size:17px;font-weight:bold;
+  cursor:pointer;box-shadow:0 8px 22px rgba(217,47,91,.3);
+  transition:.25s
+}
+button:hover{transform:translateY(-3px) scale(1.03)}
+#secret{display:none;margin-top:22px;font-size:21px;color:#d92f5b;font-weight:bold;animation:fade .7s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.signature{margin-top:25px;font-size:18px}
+</style>
+</head>
+<body>
+<div class="bg-heart h1">❤️</div><div class="bg-heart h2">💗</div>
+<div class="bg-heart h3">💕</div><div class="bg-heart h4">❤️</div><div class="bg-heart h5">💖</div>
+
+<div class="card">
+  <div class="heart">❤️</div>
+  <h1>I'm Sorry, Tanu</h1>
+  <h2>This little page is just for you.</h2>
+
+  <p>
+    Tanu, I know that I made a mistake, and honestly, I hate knowing
+    that my actions hurt you. I don't want to make excuses or pretend
+    that a simple “sorry” can fix everything.
+  </p>
+
+  <div class="note">
+    I just want you to know that I truly mean it when I say
+    <strong>I'm sorry.</strong> You are important to me, and I never
+    wanted my words or actions to make you feel hurt, upset, or
+    unimportant.
+  </div>
+
+  <div class="promise">
+    <strong>My promise to you ❤️</strong><br><br>
+    I will learn from this mistake. I will be more careful with your
+    feelings, listen to you properly, and most importantly,
+    <strong>I won't do this again.</strong><br><br>
+    I can't change what already happened, but I can make sure I don't
+    repeat it.
+  </div>
+
+  <p>
+    I don't expect you to forget everything instantly.
+    I just hope you can see how genuinely sorry I am and give me
+    the chance to make things right.
+  </p>
+
+  <button onclick="showLove()">Tanu, click this ❤️</button>
+
+  <div id="secret">
+    No matter how silly the argument was,<br>
+    I'd rather have your smile than my ego. ❤️<br><br>
+    <span style="font-size:28px">I'M REALLY SORRY, TANU. 💗</span>
+  </div>
+
+  <div class="signature">With all my heart,<br><strong>Yours ❤️</strong></div>
+</div>
+
+<script>
+function showLove(){
+  document.getElementById("secret").style.display="block";
+  document.querySelector("button").textContent="For Tanu ❤️";
+  for(let i=0;i<18;i++){
+    const h=document.createElement("div");
+    h.textContent=["❤️","💗","💕","💖"][Math.floor(Math.random()*4)];
+    h.style.position="fixed";
+    h.style.left=(Math.random()*100)+"vw";
+    h.style.bottom="-30px";
+    h.style.fontSize=(18+Math.random()*25)+"px";
+    h.style.zIndex="5";
+    h.style.animation="rise 4s linear forwards";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),4000);
+  }
+}
+</script>
+</body>
+</html>
